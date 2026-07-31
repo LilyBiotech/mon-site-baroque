@@ -1,0 +1,97 @@
+/*Réinitialisation générale du CSS*/
+*{
+    margin:0px 0px; 
+    padding:0px 0px; 
+    box-sizing: border-box;
+}
+
+/*J'ai choisi un police d'criture et une couleur pour le fond (bordeaux très foncé*/
+body{
+    font-family: eb Georgia, 'Times New Roman', Times, serif;
+    background-color: #690C07;
+}
+
+
+/*border : J'ai choisi de faire une bordure doré afin d'avoir un cadre contenant l'article*/
+/*La couleur de fond est plus clair, pour contraster avec le fond du body*/
+.container{
+    border: 5px solid #d4bb2e;
+    background-color: #8d2520;
+}
+
+
+/*Le header a la même couleur de fond que le body mais j'ai choisi de colorer le texte en doré*/
+header{
+    color:#d4bb2e ;
+    text-align: center;
+    background-color: #690C07;
+    padding: 20px;
+}
+
+/*J'ai choisi de mettre les lien de navigation par défaut dans un blanc cassé*/
+nav a{
+    color: #fdfdfc;
+}
+
+/*Lorsqu'on survole les liens du nav avec la souris, ceux-ci se colore en doré et s'agradissent légèrement*/
+nav a:hover {
+    color: #d4bb2e;
+    transform: scale(1.1);
+}
+
+/*padding : espacement interne pour que le texte ne soit pas collé aux bords du cadre*/
+section{
+    padding: 15px 30px;
+    color: #fdfdfc;
+}
+
+/*Tous les titres ont une couleur doré et j'ai ajouté un espacement interne en haut et en bas pour que ce soit aéré*/
+h2{
+    color: #d4bb2e;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+/*J'ai ajouté un bordure sombre et une ombre*/
+#video iframe {
+    border: 4px solid #3d0704;
+    box-shadow: 3px 3px 10px rgba(8, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+/*J'ai également ajouté une bordure sombre et des ombres pour toutes les images*/
+section img{
+    border: 4px solid #3d0704;
+    box-shadow: 3px 3px 10px rgba(8, 0, 0, 0.5);
+    margin: 6px;
+    margin-top: 20px;
+}
+
+#sources{
+    margin-bottom: 20px;
+}
+
+/*Pour les liens des sources, je les ai coloré en blanc cassé*/
+#sources a{
+    color: #fdfdfc;
+}
+
+/*Lorsque l'on survole ces liens avec la souris, ils se colorent en doré*/
+#sources a:hover{
+    color: #d4bb2e;
+}
+
+h5{
+    color: #d4bb2e;
+
+}
+
+/*J'ai aligné le footer au centre et je lui ai donné la même couleur que le body pour donné un effet de cadre*/
+footer{
+    background-color: #690C07;
+    color: #fdfdfc;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+

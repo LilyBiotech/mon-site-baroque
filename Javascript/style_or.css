@@ -1,0 +1,149 @@
+*{
+    margin:0px 0px; 
+    padding:0px 0px; 
+    box-sizing: border-box;
+}
+
+body{
+    font-family: eb Georgia, 'Times New Roman', Times, serif;
+    background-color: #690C07;
+}
+
+.container{
+    border: 5px solid #d4bb2e;
+    background-color: #8d2520;
+}
+
+header{
+    color:#d4bb2e ;
+    text-align: center;
+    background-color: #690C07;
+    padding: 20px;
+}
+
+nav a{
+    color: #fdfdfc;
+}
+
+nav a:hover {
+    color: #d4bb2e;
+    transform: scale(1.1);
+}
+
+section{
+    padding: 15px 30px;
+    color: #fdfdfc;
+}
+
+h2{
+    color: #d4bb2e;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+#video iframe {
+    border: 4px solid #3d0704;
+    box-shadow: 3px 3px 10px rgba(8, 0, 0, 0.5);
+    margin-bottom: 20px;
+}
+
+section img{
+    border: 4px solid #3d0704;
+    box-shadow: 3px 3px 10px rgba(8, 0, 0, 0.5);
+    margin: 6px;
+    margin-top: 20px;
+}
+
+#sources{
+    margin-bottom: 20px;
+}
+
+#sources a{
+    color: #fdfdfc;
+}
+
+#sources a:hover{
+    color: #d4bb2e;
+}
+
+h5{
+    color: #d4bb2e;
+
+}
+
+footer{
+    background-color: #690C07;
+    color: #fdfdfc;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 20px;
+}
+
+.form-livredor {
+    background-color: #3d0704;
+    border: 3px solid #d4bb2e;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+ 
+.form-livredor .form-label {
+    color: #fdfdfc;
+    font-weight: bold;
+}
+ 
+.form-livredor .form-control {
+    background-color: #fdfdfc;
+    border: 1px solid #d4bb2e;
+    color: #2b1420;
+}
+ 
+.form-livredor .form-control:focus {
+    border-color: #d4bb2e;
+    box-shadow: 0 0 0 0.2rem rgba(212, 187, 46, 0.4);
+}
+ 
+/* Le bouton en doré, comme demandé */
+.btn-dore {
+    background-color: #d4bb2e;
+    color: #3d0704;
+    font-weight: bold;
+    border: none;
+    padding: 8px 24px;
+}
+ 
+.btn-dore:hover {
+    background-color: #fdfdfc;
+    color: #3d0704;
+}
+ 
+.avis-item {
+    background-color: #690C07;
+    border: 1px solid #d4bb2e;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+ 
+.avis-item .meta {
+    font-size: 0.85em;
+    font-style: italic;
+    color: #d4bb2e;
+}
+ 
+.alert-erreur {
+    background-color: #ffdddd;
+    color: #690C07;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+ 
+.alert-succes {
+    background-color: #ddffdd;
+    color: #1a4d1a;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
